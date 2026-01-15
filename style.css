@@ -1,0 +1,670 @@
+/* Sensorika Education - Asosiy CSS fayli */
+
+/* 1. Umumiy stillar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.wrap-center {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.anim-all {
+    transition: all 0.3s ease;
+}
+
+/* 2. Header */
+.header {
+    background: linear-gradient(135deg, #28a6f3 0%, #1e88e5 100%);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-in {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.fx-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.fx-middle {
+    align-items: center;
+}
+
+.fx-1 {
+    flex: 1;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+.btn-menu {
+    display: none;
+    color: white;
+    font-size: 20px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.search-wrap {
+    margin: 0 30px;
+}
+
+.search-box {
+    position: relative;
+    max-width: 400px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.9);
+    font-size: 14px;
+}
+
+.search-box button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #28a6f3;
+    cursor: pointer;
+}
+
+.btn-search {
+    display: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.btn-fav {
+    background: white;
+    color: #28a6f3;
+    padding: 8px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-fav:hover {
+    background: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* 3. Menyu */
+.mmenu-panel {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: none;
+}
+
+.mmenu {
+    list-style: none;
+    padding: 20px;
+}
+
+.mmenu li {
+    margin-bottom: 10px;
+}
+
+.mmenu a {
+    color: #333;
+    text-decoration: none;
+    padding: 8px 0;
+    display: block;
+    border-bottom: 1px solid #eee;
+    transition: color 0.3s ease;
+}
+
+.mmenu a:hover {
+    color: #28a6f3;
+}
+
+/* 4. Kontent */
+.wrap-main {
+    flex: 1;
+    padding: 30px 0;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* 5. Sayt tavsifi */
+.site-desc-wr {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.site-desc .title {
+    color: #28a6f3;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.site-desc .title span {
+    padding-bottom: 10px;
+    border-bottom: 3px solid #28a6f3;
+}
+
+.site-desc p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* 6. Bo'limlar */
+.sect {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.sect-header {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.sect-title {
+    font-size: 22px;
+    color: #28a6f3;
+    font-weight: 600;
+}
+
+.sect-link {
+    color: #28a6f3;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.sect-link:hover {
+    color: #1e88e5;
+    text-decoration: underline;
+}
+
+/* 7. O'quvchi kartochkalari */
+.short-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.short-item {
+    position: relative;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.short-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-color: #28a6f3;
+}
+
+.short-in {
+    padding: 20px;
+}
+
+.short-img-holder {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.short-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.short-item:hover .short-img {
+    transform: scale(1.05);
+}
+
+.img-fit {
+    object-fit: cover;
+}
+
+.short-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.short-desc {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    height: 42px;
+    overflow: hidden;
+}
+
+.short-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* 8. Reyting */
+.mrating {
+    font-size: 16px;
+}
+
+.rating {
+    display: inline-block;
+}
+
+.unit-rating {
+    list-style: none;
+    position: relative;
+    height: 20px;
+    width: 100px;
+    background: url('/templates/Default/images/stars.png') repeat-x 0 0;
+}
+
+.current-rating {
+    position: absolute;
+    height: 20px;
+    background: url('/templates/Default/images/stars.png') repeat-x 0 -20px;
+}
+
+.unit-rating li {
+    display: inline;
+}
+
+.unit-rating li a {
+    position: absolute;
+    height: 20px;
+    text-decoration: none;
+}
+
+.unit-rating li a:hover {
+    background: url('/templates/Default/images/stars.png') repeat-x 0 -20px;
+}
+
+.unit-rating a.r1-unit { width: 20px; left: 0; }
+.unit-rating a.r2-unit { width: 40px; left: 20px; }
+.unit-rating a.r3-unit { width: 60px; left: 40px; }
+.unit-rating a.r4-unit { width: 80px; left: 60px; }
+.unit-rating a.r5-unit { width: 100px; left: 80px; }
+
+/* 9. Label'lar */
+.short-label {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+}
+
+.short-hit {
+    background: #e74c3c;
+}
+
+.short-upd {
+    background: #f39c12;
+}
+
+.short-new {
+    background: #2ecc71;
+}
+
+/* 10. Top yangiliklar */
+.sect-wide {
+    display: flex;
+    gap: 30px;
+}
+
+.sect-col {
+    flex: 1;
+}
+
+.top-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+.top-item:hover {
+    border-color: #28a6f3;
+    background: #f8f9ff;
+    transform: translateX(5px);
+}
+
+.top-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    margin-right: 15px;
+    overflow: hidden;
+}
+
+.top-desc {
+    flex: 1;
+}
+
+.top-title {
+    font-weight: 600;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.mb-remove {
+    margin-bottom: 0 !important;
+}
+
+/* 11. Fikrlar */
+.sect-lcomms {
+    background: #f8f9ff;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.lcomm {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.lcomm:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.lcomm-text {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    border-left: 3px solid #28a6f3;
+}
+
+.lcomm-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lcomm-av {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.lcomm-title {
+    color: #28a6f3;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.lcomm-name {
+    color: #777;
+    font-size: 13px;
+}
+
+.lcomm-date {
+    color: #999;
+}
+
+/* 12. Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.ft-copyr {
+    font-size: 14px;
+    color: #bdc3c7;
+}
+
+/* 13. Responsive */
+@media (max-width: 768px) {
+    .btn-menu {
+        display: block;
+    }
+    
+    .search-wrap {
+        display: none;
+    }
+    
+    .btn-search {
+        display: block;
+    }
+    
+    .btn-fav {
+        padding: 6px 15px;
+        font-size: 13px;
+        margin-left: 10px;
+    }
+    
+    .sect-wide {
+        flex-direction: column;
+    }
+    
+    .short-items {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    
+    .header-in {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .short-items {
+        grid-template-columns: 1fr;
+    }
+    
+    .sect {
+        padding: 15px;
+    }
+    
+    .site-desc-wr {
+        padding: 20px;
+    }
+    
+    .site-desc .title {
+        font-size: 22px;
+    }
+    
+    .sect-title {
+        font-size: 18px;
+    }
+    
+    .footer {
+        padding: 15px;
+    }
+}
+
+/* 14. Yulduzcha animatsiyasi */
+.fa-star {
+    color: #FFD700;
+    animation: starTwinkle 2s infinite;
+}
+
+@keyframes starTwinkle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* 15. Kartochka hover effekti */
+.short-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #28a6f3, transparent);
+    transition: left 0.5s ease;
+}
+
+.short-item:hover::before {
+    left: 100%;
+}
+
+/* 16. Gradient fonlar */
+.sect:nth-child(odd) .sect-header {
+    background: linear-gradient(90deg, #28a6f3, #1e88e5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* 17. Linklar */
+a {
+    color: #28a6f3;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #1e88e5;
+}
+
+/* 18. Clearfix */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.fx-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.fx-last {
+    margin-bottom: 30px;
+}
+
+.js-bg {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* 19. Qo'shimcha animatsiyalar */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.short-item {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.short-item:nth-child(2) { animation-delay: 0.1s; }
+.short-item:nth-child(3) { animation-delay: 0.2s; }
+.short-item:nth-child(4) { animation-delay: 0.3s; }
+.short-item:nth-child(5) { animation-delay: 0.4s; }
+.short-item:nth-child(6) { animation-delay: 0.5s; }
+.short-item:nth-child(7) { animation-delay: 0.6s; }
+.short-item:nth-child(8) { animation-delay: 0.7s; }
+.short-item:nth-child(9) { animation-delay: 0.8s; }
+.short-item:nth-child(10) { animation-delay: 0.9s; }
+
+/* 20. Scroll effekt */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #28a6f3;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1e88e5;
+}
